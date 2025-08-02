@@ -1,0 +1,22 @@
+{
+  "android": {
+    "configAssetsName": "tcsas-android-configurations.json",
+    "debug": true,
+    "enableX5Core": true,
+    "x5LicenseKey": "",
+    "x5DocLicenseKey": "",
+    "x5Core32Url": "",
+    "x5Core64Url": ""
+  },
+  "ios": {
+    "configAssetsName": "tcsas-ios-configurations.json",
+    "debug": true,
+    "logEnable": true,
+    "inspectableEnabled": true
+  },
+  "common":{
+    "appName": "tcmpp-flutter",
+    "appVersion": "1.0.0",
+    "assetPathOfPresets": "res/offline"
+  }
+}
